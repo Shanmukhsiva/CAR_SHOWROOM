@@ -1,0 +1,111 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#000;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1502877338535-766e1452684a?w=1200')
+center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:60px;
+}
+
+.hero button{
+padding:12px 30px;
+margin-top:20px;
+border:none;
+background:#ff4d00;
+color:white;
+cursor:pointer;
+border-radius:30px;
+}
+
+.cars{
+padding:60px 10%;
+}
+
+.cars h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.car-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#222;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3,p{
+padding:10px;
+}
+
+.card button{
+margin:10px;
+padding:10px 20px;
+border:none;
+background:#ff4d00;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+
+.offers{
+padding:60px 10%;
+text-align:center;
+}
+
+.offer-box{
+background:linear-gradient(45deg,#ff4d00,#ff8800);
+padding:40px;
+border-radius:15px;
+}
